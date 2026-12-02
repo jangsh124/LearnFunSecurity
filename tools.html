@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>도구 · 보안, 쉽게 배우기</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="페이지 및 섹션 바로가기"><div class="scroll">
+  <span class="grp">페이지</span>
+  <a href="index.html">홈</a><a href="basics.html">기초</a><a href="intermediate.html">중급</a><a href="everyday.html">생활 보안</a><a href="news.html">소식</a><a href="tools.html">도구</a>
+  <span class="grp">도구</span>
+  <a href="#glossary">용어 사전</a><a href="#checklist">내 점검표</a>
+</div></nav>
+<section id="glossary" class="band"><div class="wrap">
+  <h2>보안 용어 사전 · 한국어와 영어</h2>
+  <label for="gq">한국어나 영어로 찾기</label>
+  <input id="gq" placeholder="예: 랜섬웨어, phishing, 제로데이" style="max-width:420px">
+  <p class="small mute" id="glCount"></p>
+  <div class="gl" id="gl"></div>
+  <p class="mute" id="glEmpty" hidden>찾는 용어가 없어요.</p>
+</div></section>
+<section id="checklist" class="band"><div class="wrap">
+  <h2>오늘 바로 할 수 있는 보안 점검</h2>
+  <p>체크한 내용은 이 브라우저에만 저장돼요. 기초 단계에서 배운 내용을 하나씩 실천해보세요.</p>
+  <div class="meter" aria-hidden="true"><i id="ckBar" style="background:var(--blue)"></i></div>
+  <p class="score" id="ckScore" aria-live="polite"></p>
+  <div class="check" id="ck"></div>
+</div></section>
+<footer class="band"><div class="wrap small mute">
+  <p>개인 학습용으로 만든 보안 입문 사이트예요. 예시에 나온 회사와 주소는 가상의 것이에요. 실습은 허락된 환경에서만 하세요. 더 깊이 공부하려면 PortSwigger Web Security Academy, TryHackMe, OverTheWire 같은 무료 실습 사이트가 좋아요.</p>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>

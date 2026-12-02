@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>최근 보안 소식 · 보안, 쉽게 배우기</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="페이지 및 섹션 바로가기"><div class="scroll">
+  <span class="grp">페이지</span>
+  <a href="index.html">홈</a><a href="basics.html">기초</a><a href="intermediate.html">중급</a><a href="everyday.html">생활 보안</a><a href="news.html">소식</a><a href="tools.html">도구</a>
+  <span class="grp">소식</span>
+  <a href="#recent-news">최근 보안 소식</a>
+</div></nav>
+<section id="recent-news" class="band"><div class="wrap">
+  <p class="lv">최신 소식 · 2026년 10~11월</p>
+  <h2>최근 보안 소식: 개념이 현실에서 일어나는 장면</h2>
+  <h3>1. 한 줄 요약 — 비유로 먼저 이해</h3>
+  <p>이 섹션은 <b>교과서 연습문제가 아니라 실제 사건 기록</b>이에요. 앞에서 배운 개념(피싱, 공급망 공격, 지갑 보안)이 2026년 10~11월에 실제로 어떻게 일어났는지, 날짜와 출처와 함께 정리했어요. 새 소식이 생기면 여기에 계속 추가돼요.</p>
+  <h3>2. 왜 중요한지 — 실생활에서</h3>
+  <div class="life"><b class="t">실생활에서</b>
+    <ul><li>아래 사건 중에는 <b>내가 쓰는 서비스</b>(거래소, 하드웨어 지갑, 자주 가는 웹사이트)가 직접 나온 것도 있어요. "남의 일"이 아니라 "내 일"인지 확인하는 게 이 섹션의 목적이에요.</li>
+    <li>사건을 읽을 때는 중급 8의 네 가지 질문을 써보세요. 무엇이 뚫렸나, 어떻게 뚫렸나, 세 가지 약속 중 무엇이 깨졌나, 나와 관련 있나.</li></ul>
+  </div>
+  <h3>3. 핵심 설명 — 사건 카드</h3>
+  <div class="cards">
+    <div class="card"><div class="k">2026년 10월 28일 · 정보 유출</div><h3>미국 국토안보부 직원 41,191명의 정보가 공개됐어요</h3><p><b>무슨 일:</b> 해킹 단체가 미국 국토안보부(DHS) 직원과 계약직 41,191명의 이름, 직책, 근무지 이메일과 전화번호, 내부 시스템 접근 권한을 모아 공개했어요. 집 주소나 주민번호 같은 개인 정보는 포함되지 않았다고 해요.</p><p><b>왜 중요해요:</b> "직장 연락처만 새나갔는데 무슨 문제야?"라고 생각할 수 있어요. 하지만 이름과 직책, 전화번호만 알아도 그 사람을 속이는 사칭 전화와 피싱 메일을 만들 수 있어요. 정보 유출의 위험은 돈이 아니라 <b>다음 사기의 재료</b>가 된다는 거예요.</p><p><b>연결되는 개념:</b> <a href="intermediate.html#breach">중급 6 유출 대응</a> · <a href="basics.html#privacy">기초 8 개인정보</a> · <a href="intermediate.html#social">중급 5 사회공학</a></p></div>
+    <div class="card"><div class="k">2026년 10월 29일 · 거래소 해킹</div><h3>바이낸스에서 약 63억 달러어치 코인이 빠져나갔어요</h3><p><b>무슨 일:</b> 공격자가 가짜 채용 면접으로 직원의 노트북을 감염시킨 뒤, 거래소 내부의 지갑 서명 서비스를 이용해 약 63억 4천만 달러어치의 코인을 빼냈어요. 이더리움의 EIP-7702 기능을 악용해서, 개인키를 훔치지 않고도 핫월렛의 돈을 움직이게 했어요. FBI는 북한의 TraderTraitor 조직이 저지른 것으로 발표했어요. 바이낸스는 약 30억 달러를 동결했고, 이용자 피해는 회사 자금으로 메우겠다고 밝혔어요.</p><p><b>왜 중요해요:</b> 가장 큰 거래소도 사람 한 명의 노트북에서 시작된 공격에 뚫렸어요. 기술보다 <b>사람을 속이는 사회공학</b>이 먼저였고, "가짜 면접"이 그 수법이었어요. "면접 과제를 받아서 실행하세요"라는 말은 이제 보안 사고의 시작 신호예요.</p><p><b>연결되는 개념:</b> <a href="intermediate.html#social">중급 5 사회공학</a> · <a href="intermediate.html#wallet">중급 7 코인 지갑</a> · <a href="intermediate.html#crypto">중급 1 암호화</a></p></div>
+    <div class="card"><div class="k">2026년 10월 29일 발표 · 11월 25일 확대 공개 · 거래소 유출</div><h3>빗썸 내부 시스템 침입, 여권번호와 계좌번호까지 새나갔어요</h3><p><b>무슨 일:</b> 빗썸의 내부 협업 시스템(DaouOffice)에 10월 12일부터 27일까지 약 15일 동안 침입자가 들어와 있었어요. 처음에는 7,159명의 정보가 새나갔다고 했지만, 11월 25일 추가 조사에서 여권번호, 계좌번호, 신분증 사본, 거래 내역, 코인 지갑 주소 등 19가지 종류의 정보가 더 확인됐어요. 코인 자체는 도난되지 않았어요.</p><p><b>왜 중요해요:</b> 코인이 안 털렸다고 안전한 게 아니에요. 여권번호와 계좌번호, 지갑 주소가 있으면 <b>그 사람을 정확히 아는 척하는 피싱</b>이 가능해져요. "빗썸입니다, 본인 확인이 필요합니다"라는 전화가 오면, 내 정보를 줄줄 읊는 사기범을 만나게 돼요.</p><p><b>연결되는 개념:</b> <a href="intermediate.html#breach">중급 6 유출 대응</a> · <a href="basics.html#phishing">기초 5 피싱</a> · <a href="basics.html#privacy">기초 8 개인정보</a></p></div>
+    <div class="card"><div class="k">2026년 11월 16일 · 공급망 공격</div><h3>OPTIMJACK: 믿던 웹사이트 178곳이 하루 동안 악성코드를 퍼뜨렸어요</h3><p><b>무슨 일:</b> 웹사이트를 고치는 데 쓰는 Optimizely라는 서비스의 취약점을 노려, BBC, CNN, Zoom, IKEA 같은 178개 기관의 웹사이트에 악성 자바스크립트가 심어졌어요. 188개의 코드 조각이 감염됐고, 약 16시간 동안 방문자에게 퍼졌어요. 그 코드는 코인 지갑 주소를 공격자 주소로 바꿔치기하고, 결제 카드 정보를 훔치고, 로그인 쿠키를 빼가고, 오래된 아이폰에는 공격 코드를 심으려 했어요.</p><p><b>왜 중요해요:</b> 내가 간 사이트는 멀쩡했어요. 문제는 그 사이트가 <b>믿고 불러온 남의 코드</b>였어요. "믿을 만한 큰 사이트니까 안전하다"는 말이 통하지 않는 이유예요. 웹사이트의 보안은 그 사이트 혼자 정하는 게 아니라, 거기에 붙은 수많은 외부 코드까지 포함해요.</p><p><b>연결되는 개념:</b> <a href="intermediate.html#xss">중급 4 XSS</a> · <a href="intermediate.html#wallet">중급 7 코인 지갑</a> · <a href="intermediate.html#news">중급 8 보안 뉴스 읽는 법</a></p></div>
+    <div class="card"><div class="k">2026년 11월 18일 확인 · 하드웨어 지갑 변조</div><h3>Ledger 지갑에 몰래 심은 칩: 베를린에서도 확인됐어요</h3><p><b>무슨 일:</b> 범죄 조직이 진짜 Ledger 하드웨어 지갑을 사서 열어본 뒤, 복구 문구(시드 문구)를 몰래 빼내는 작은 칩을 심고 다시 판매했어요. 10월에 동남아시아에서 처음 발견됐고, 11월 18일에는 베를린에서도 확인됐어요. 두바이에서도 의심 사례가 조사 중이에요. Ledger는 "공식 홈페이지에서 산 제품은 안전하고, 지갑 자체의 칩이나 운영체제에는 문제가 없다"고 밝혔어요.</p><p><b>왜 중요해요:</b> 하드웨어 지갑은 "가장 안전한 보관법"으로 알려져 있지만, <b>어디서 샀는지</b>가 안전을 결정해요. 공식 홈페이지가 아닌 곳에서 산 지갑은, 겉은 진짜여도 속이 바뀐 것일 수 있어요. "공식 경로로 사기"가 보안 그 자체예요.</p><p><b>연결되는 개념:</b> <a href="intermediate.html#wallet">중급 7 코인 지갑</a> · <a href="intermediate.html#news">중급 8 보안 뉴스 읽는 법</a></p></div>
+    <div class="card"><div class="k">2026년 11월 24일 확인 · 수탁사 침입</div><h3>Zodia Custody: 고객 연락처가 새나갔지만, 자금은 안전했어요</h3><p><b>무슨 일:</b> 스탠다드차타드 은행 계열의 코인 수탁사 Zodia Custody가 11월 23일에 외부의 정찰 시도를 감지하고 기업용 API를 잠시 중단했어요. 11월 24일에는 소수 고객과 직원의 이름, 이메일 같은 연락처 정보가 새나간 것이 확인됐어요. 회사 측은 "허가되지 않은 거래는 없었다"고 밝혔고, 자금은 건드려지지 않았어요.</p><p><b>왜 중요해요:</b> 돈이 안 털렸다고 끝난 게 아니에요. 이름과 이메일은 <b>그 회사를 사칭하는 피싱 메일</b>의 재료예요. "Zodia에서 보낸 메일입니다, 확인해주세요"라는 메일이 오면, 진짜인지 의심하는 습관이 필요해요. 고객 정보 유출의 2차 피해는 거의 항상 피싱이에요.</p><p><b>연결되는 개념:</b> <a href="intermediate.html#breach">중급 6 유출 대응</a> · <a href="basics.html#phishing">기초 5 피싱</a> · <a href="intermediate.html#wallet">중급 7 코인 지갑</a></p></div>
+  </div>
+  <p class="small mute">이 카드들은 2026년 12월 1일 기준으로 확인된 내용이에요. 금액과 피해 규모는 조사 기관마다 조금씩 다르게 집계돼요. 정확한 출처는 아래 "더 알아보기"를 확인하세요.</p>
+  <h3>4. 직접 해보기 — 네 가지 질문으로 사건 하나 읽기</h3>
+  <div class="lab">
+    <h3>OPTIMJACK 사건으로 연습하기</h3>
+    <p class="small mute">위 카드 중 OPTIMJACK을 골라서, 중급 8의 네 가지 질문에 답해보세요.</p>
+    <ol class="steps">
+      <li><b>무엇이 뚫렸나?</b>Optimizely라는 외부 서비스예요. BBC나 Zoom 같은 사이트 자체가 뚫린 게 아니에요. (힌트: 성벽 그림에서 "앱과 서버" 바깥, "믿고 불러온 남의 코드" 겹이에요.)</li>
+      <li><b>어떻게 뚫렸나?</b>공급망 공격이에요. 신뢰하는 외부 코드를 오염시켜서, 그 코드를 쓰는 모든 사이트에 한 번에 퍼뜨렸어요.</li>
+      <li><b>세 가지 약속 중 무엇이 깨졌나?</b>기밀성(쿠키와 카드 정보 유출)과 무결성(코인 주소 바꿔치기)이 함께 깨졌어요.</li>
+      <li><b>나와 관련 있나?</b>11월 16일에 BBC, CNN, Zoom 같은 사이트를 방문했다면, 그날은 위험에 노출됐을 수 있어요. 코인 지갑 주소를 복사해서 보낸 적이 있다면, 보낸 주소가 맞는지 다시 확인해보세요.</li>
+    </ol>
+  </div>
+  <h3>5. 오늘 바로 할 일</h3>
+  <ol class="steps">
+    <li><b>빗썸을 쓴다면, 빗썸 홈페이지의 개인정보 유출 조회로 내 정보가 포함됐는지 확인하기</b>포함됐다면 "빗썸입니다"라는 전화와 문자에 특히 조심하세요.</li>
+    <li><b>Ledger 지갑을 공식 홈페이지가 아닌 곳에서 샀다면, Ledger 지원팀에 문의하기</b>2026년 1월 이후 베를린에서 산 제품이 대상이에요. 새 지갑을 설정하기 전에 꼭 확인하세요.</li>
+    <li><b>아이폰·아이패드 소프트웨어 업데이트하기</b>OPTIMJACK은 오래된 iOS를 노렸어요. 최신 버전이면 공격 코드가 통하지 않아요.</li>
+    <li><b>코인 송금 전 주소 끝까지 확인하기</b>앞자리만 보고 보내지 말고, 주소 전체를 한 번 더 보세요. (중급 7 주소 중독 참고)</li>
+  </ol>
+  <h3>6. 더 알아보기 — 출처</h3>
+  <p class="small mute">아래 링크는 사건을 보도한 믿을 만한 출처예요. 자세한 내용은 원문에서 확인하세요.<br>
+  · 바이낸스 해킹: BleepingComputer — https://www.bleepingcomputer.com/news/security/binance-links-63-billion-crypto-theft-to-compromised-devops-laptop/ · FBI 발표 — https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack<br>
+  · DHS 직원 정보 공개: Nextgov — https://www.nextgov.com/cybersecurity/2026/10/dhs-personnel-leak-exposes-contact-details-and-sensitive-job-information/416901/ · SecurityWeek — https://www.securityweek.com/over-41000-dhs-employee-records-leaked-online/<br>
+  · 빗썸 유출 확대: CybersecurityNews — https://cybersecuritynews.com/bithumb-hacked-for-15-days/amp/ · The Cryptonomist — https://en.cryptonomist.ch/2026/11/26/bithumb-security-breach/<br>
+  · OPTIMJACK: The Register — https://www.theregister.com/cyber-crime/2026/11/17/optimizely-hack-turns-worlds-biggest-websites-into-malware-dispensers/5310448 · ReversingLabs — https://www.reversinglabs.com/blog/optimjack-when-trusted-javascript-becomes-a-supply-chain-attack<br>
+  · Ledger 변조: Bitcoin Magazine — https://bitcoinmagazine.com/news/ledger-tampered-wallets-berlin-dubai · Crypto Briefing — https://cryptobriefing.com/ledger-tampered-hardware-wallets-berlin/<br>
+  · Zodia Custody: ValueWalk (Reuters 보도 인용) — https://www.valuewalk.com/zodia-custody-breach-standard-chartered-crypto-bet/<br>
+  관련 개념: <a href="intermediate.html#news">중급 8 보안 뉴스를 읽는 4가지 질문</a> · <a href="intermediate.html#breach">중급 6 유출 대응 6단계</a> · <a href="intermediate.html#wallet">중급 7 코인 지갑</a></p>
+</div></section>
+<footer class="band"><div class="wrap small mute">
+  <p>개인 학습용으로 만든 보안 입문 사이트예요. 예시에 나온 회사와 주소는 가상의 것이에요. 실습은 허락된 환경에서만 하세요. 더 깊이 공부하려면 PortSwigger Web Security Academy, TryHackMe, OverTheWire 같은 무료 실습 사이트가 좋아요.</p>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>
